@@ -1,0 +1,323 @@
+HTML CODE :
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ChoiceCart – Online Shopping</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<!-- Top Navbar (Flipkart style) -->
+<header class="navbar">
+<div class="container">
+<div class="brand">Choice<span>Cart</span></div>
+<form class="search">
+<input type="text" placeholder="Search for products, brands and more"/>
+<button type="submit">Search</button>
+</form>
+<nav class="quick-links">
+<a href="#">Login</a>
+<a href="#">Become a Seller</a>
+<a href="#">More</a>
+<a class="cart" href="#"> Cart</a>
+</nav>
+</div>
+</header>
+<!-- Category strip -->
+<section class="category-strip">
+<div class="container cat-row">
+<a href="#mobiles" class="cat">
+<img src="img/cat-mobiles.png" alt="Mobiles"/><span>Mobiles</span>
+</a>
+<a href="#fashion" class="cat">
+<img src="img/cat-fashion.png" alt="Fashion"/><span>Fashion</span>
+</a>
+<a href="#electronics" class="cat">
+<img src="img/cat-electronics.png" alt="Electronics"/><span>Electronics</span>
+</a>
+<a href="#home" class="cat">
+<img src="img/cat-home.png" alt="Home"/><span>Home</span>
+</a>
+<a href="#appliances" class="cat">
+<img src="img/cat-appliances.png" alt="Appliances"/><span>Appliances</span>
+</a>
+<a href="#beauty" class="cat">
+<img src="img/cat-beauty.png" alt="Beauty"/><span>Beauty</span>
+</a>
+<a href="#sports" class="cat">
+<img src="img/cat-sports.png" alt="Sports"/><span>Sports</span>
+</a>
+</div>
+</section>
+<!-- Hero banner -->
+<section class="hero">
+<!-- Use your own banner image file OR keep this online placeholder -->
+<img src="img/banner.jpg" alt="Sale Banner"
+onerror="this.src='https://via.placeholder.com/1200x280?text=ChoiceCart+Sale+Banner';"/>
+</section>
+<!-- Product sections -->
+<main class="container">
+<h2 id="mobiles">Top Deals on Mobiles</h2>
+<div class="grid">
+<article class="card">
+<img
+src="https://www.techspecs.info/_next/image/?url=https%3A%2F%2Fwww.techspecs.info%2Fuplo
+ads%2FSAMSUNG_GALAXY_S26_ULTRA_5_G_9232e2ad7e.png&w=640&q=75"
+alt="Smartphone"
+onerror="this.src='https://picsum.photos/seed/phone1/500/400';"/>
+<h3>SAMSUNG S25 ULTRA 5G</h3>
+<p class="price">1,24,999 <span class="mrp">1,49,999</span> <span class="off">25%
+off</span></p>
+<p class="desc">6.5" Display • 5000 mAh • 200MP</p>
+<button class="btn">Add to Cart</button>
+</article>
+<article class="card">
+<img src="https://www.lowyat.net/wp-content/uploads/2025/10/oneplus-15-3.jpg"
+alt="Smartphone"
+onerror="this.src='https://picsum.photos/seed/phone2/500/400';"/>
+<h3>ONEPLUS 15 5G</h3>
+<p class="price">61,499 <span class="mrp">74,999</span> <span class="off">23%
+off</span></p>
+<p class="desc">144Hz • Dual Stereo Speakers • 120W Charge</p>
+<button class="btn">Add to Cart</button>
+</article>
+<article class="card">
+<img src="https://encryptedtbn0.
+gstatic.com/images?q=tbn:ANd9GcR8UfXODVS_K_guPUm-
+YQJlG1a7uNjz96QlJKpvw6NpAfA3Ek3P9pCa7u8&s=10" alt="Smartphone"
+onerror="this.src='https://picsum.photos/seed/phone3/500/400';"/>
+<h3>SAMSUNG A56</h3>
+<p class="price">27,999 <span class="mrp">33,499</span> <span class="off">16%
+off</span></p>
+<p class="desc">FHD+ Display • 5000 mAh</p>
+<button class="btn">Add to Cart</button>
+</article>
+<article class="card">
+<img src="https://encryptedtbn0.
+gstatic.com/images?q=tbn:ANd9GcTmKm4kVn_okhjMtO5CF7FeVWx-
+Td4X7HrVTkoXuydEgg&s=10" alt="Smartphone"
+onerror="this.src='https://picsum.photos/seed/phone4/500/400';"/>
+<h3>iPhone 17</h3>
+<p class="price">88,499 <span class="mrp">1,12,999</span> <span class="off">20%
+off</span></p>
+<p class="desc">AMOLED • 64MP • 45W Fast Charge</p>
+<button class="btn">Add to Cart</button>
+</article>
+</div>
+<h2 id="electronics">Best of Electronics</h2>
+<div class="grid">
+<article class="card">
+<img
+src="https://assets.myntassets.com/w_200,q_30,dpr_3,fl_progressive,f_webp/assets/images/2025
+/AUGUST/21/8K9W92D2_65f2b3210bbb49d2bea9446ef8623b64.jpg" alt="Headphones"
+onerror="this.src='https://picsum.photos/seed/headphones/500/400';"/>
+<h3>Wireless Headphones</h3>
+<p class="price">5,799 <span class="mrp">12,499</span> <span class="off">28%
+off</span></p>
+<p class="desc">Deep bass • 12h battery</p>
+<button class="btn">Add to Cart</button>
+</article>
+<article class="card">
+<img src="https://m.mediaamazon.
+com/images/I/61I431q8rhL._AC_UF1000,1000_QL80_.jpg" alt="Smartwatch"
+onerror="this.src='https://picsum.photos/seed/watch/500/400';"/>
+<h3>Smartwatch S2</h3>
+<p class="price">22,199 <span class="mrp">29,999</span> <span class="off">27%
+off</span></p>
+<p class="desc">SpO • Sports modes • IP68</p>
+<button class="btn">Add to Cart</button>
+</article>
+<article class="card">
+<img src="https://avstore.in/cdn/shop/files/2.AVStore-JBL-PartyBox-110-160W-Portable-
+Wireless-Speaker-Front-Left-Angled-View.jpg?v=1682411625&width=2000" alt="Speaker"
+onerror="this.src='https://picsum.photos/seed/speaker/500/400';"/>
+<h3>Bluetooth Speaker</h3>
+<p class="price">1,099 <span class="mrp">1,499</span> <span class="off">26%
+off</span></p>
+<p class="desc">Portable • Powerful sound</p>
+<button class="btn">Add to Cart</button>
+</article>
+<article class="card">
+<img src="https://www.lapcare.com/cdn/shop/files/1_00a40c74-556e-4b9f-a7e6-
+aea4ace62dce.webp?v=1757326736&width=2798" alt="Keyboard"
+onerror="this.src='https://picsum.photos/seed/keyboard/500/400';"/>
+<h3>Wireless Keyboard</h3>
+<p class="price">899 <span class="mrp">1,199</span> <span class="off">25%
+off</span></p>
+<p class="desc">Silent keys • Compact</p>
+<button class="btn">Add to Cart</button>
+</article>
+</div>
+</main>
+<footer class="footer">
+<div class="container">
+<p>© 2025 ChoiceCart • Simple HTML + CSS demo</p>
+</div>
+</footer>
+</body>
+</html>
+CSS CODE :
+/* Reset-ish */
+* { box-sizing: border-box; }
+body {
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+background: #f1f3f6; /* Flipkart-like gray */
+color: #212121;
+line-height: 1.45;
+}
+.container { width: 95%; max-width: 1200px; margin: 0 auto; }
+/* Navbar (Flipkart blue) */
+.navbar {
+background: #2874f0;
+color: #fff;
+position: sticky;
+top: 0;
+z-index: 50;
+}
+.navbar .container {
+display: flex;
+align-items: center;
+gap: 16px;
+padding: 10px 0;
+}
+.brand {
+font-weight: 800;
+font-size: 22px;
+letter-spacing: 0.3px;
+}
+.brand span { color: #ffe500; } /* yellow accent */
+/* Search box */
+.search {
+flex: 1;
+display: flex;
+background: #fff;
+border-radius: 4px;
+overflow: hidden;
+}
+.search input {
+flex: 1;
+border: 0;
+padding: 10px 12px;
+outline: none;
+font-size: 14px;
+}
+.search button {
+border: 0;
+background: #ffe500;
+padding: 0 16px;
+font-weight: 700;
+cursor: pointer;
+}
+/* Right links */
+.quick-links a {
+color: #fff;
+text-decoration: none;
+margin-left: 12px;
+font-weight: 600;
+white-space: nowrap;
+}
+.quick-links .cart { background: rgba(0,0,0,0.2); padding: 8px 10px; border-radius: 4px; }
+/* Category strip */
+.category-strip {
+background: #fff;
+border-bottom: 1px solid #e0e0e0;
+}
+.cat-row {
+display: grid;
+grid-template-columns: repeat(7, 1fr);
+gap: 10px;
+padding: 10px 0;
+}
+.cat {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 6px;
+text-decoration: none;
+color: #212121;
+font-weight: 600;
+font-size: 13px;
+}
+.cat img {
+width: 56px;
+height: 56px;
+object-fit: contain;
+}
+/* Banner */
+.hero img {
+width: 100%;
+height: 280px;
+object-fit: cover;
+display: block;
+}
+/* Product grid */
+main h2 {
+margin: 18px 0 10px;
+font-size: 20px;
+}
+.grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 14px;
+margin-bottom: 20px;
+}
+.card {
+background: #fff;
+border: 1px solid #eaeaea;
+border-radius: 6px;
+overflow: hidden;
+display: flex;
+flex-direction: column;
+transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.08); }
+.card img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+background: #fafafa;
+}
+.card h3 { margin: 10px 10px 0; font-size: 16px; }
+.desc { margin: 6px 10px 10px; color: #555; font-size: 13px; }
+.price {
+margin: 6px 10px 0;
+font-weight: 700;
+color: #388e3c; /* green price */
+}
+.price .mrp { color: #9e9e9e; text-decoration: line-through; margin-left: 6px; font-weight: 500; }
+.price .off { color: #d32f2f; margin-left: 6px; font-weight: 700; font-size: 12px; }
+.btn {
+margin: 10px;
+padding: 10px 12px;
+background: #ff9f00; /* Flipkart add-to-cart color */
+border: none;
+border-radius: 4px;
+font-weight: 700;
+cursor: pointer;
+}
+.btn:hover { opacity: 0.95; }
+/* Footer */
+.footer {
+background: #172337;
+color: #fff;
+margin-top: 20px;
+padding: 16px 0;
+font-size: 14px;
+}
+/* Responsive */
+@media (max-width: 1000px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 720px) {
+.search { order: 3; }
+.quick-links { display: none; }
+.cat-row { grid-template-columns: repeat(4, 1fr); }
+.grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 460px) {
+.cat-row { grid-template-columns: repeat(3, 1fr); }
+.grid { grid-template-columns: 1fr; }
+}
+
+
+
